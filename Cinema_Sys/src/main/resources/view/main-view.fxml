@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<?import javafx.scene.image.ImageView?>
+<BorderPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="controller.MainController">
+
+
+    <top>
+        <VBox spacing="10" style="-fx-padding: 10; -fx-background-color: #1e1e2f;">
+
+            <Label text="🎬 Cinema System"
+                   style="-fx-text-fill: white; -fx-font-size: 26px;" />
+
+            <HBox spacing="10">
+
+                <TextField fx:id="searchField"
+                           promptText="Search movie..."
+                           style="-fx-pref-width: 200;" />
+
+                <Button text="Search" onAction="#searchMovies"/>
+                <Button text="Search API" onAction="#loadMoviesFromAPI"/>
+                <Button text="Load Movies" onAction="#loadMovies"/>
+
+                <Button text="Contact Us" onAction="#contactUs"/>
+
+            </HBox>
+
+        </VBox>
+    </top>
+
+    <center>
+        <HBox spacing="20" style="-fx-padding: 10;">
+
+
+            <ListView fx:id="movieList" prefWidth="300"/>
+
+
+            <VBox spacing="10">
+
+                <ImageView fx:id="posterView"
+                           fitWidth="250"
+                           fitHeight="350"
+                           preserveRatio="true"
+                           style="-fx-border-color: black;"/>
+
+                <Label text="Movie Poster"
+                       style="-fx-font-size: 14px;"/>
+
+            </VBox>
+
+        </HBox>
+    </center>
+<bottom>
+    <Button text="Book Seats" onAction="#openSeats"/>
+
+        <VBox spacing="10" style="-fx-padding: 10; -fx-background-color: #eeeeee;">
+
+            <Button text="Book Seats" onAction="#openSeats"/>
+
+            <HBox spacing="10">
+
+                <TextField fx:id="ticketCount" promptText="Number of tickets"/>
+
+                <Button text="Calculate Price" onAction="#calculatePrice"/>
+                <Button text="Pay Now" onAction="#payTickets"/>
+
+                <Label fx:id="priceLabel" text="Total: 0 DT"/>
+
+            </HBox>
+
+        </VBox>
+
+</bottom>
+
+</BorderPane>

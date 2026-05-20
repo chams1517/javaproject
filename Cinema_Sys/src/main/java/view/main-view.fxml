@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="controller.MainController">
+
+    <top>
+        <Label text="🎬 Movie App"
+               style="-fx-font-size: 24px; -fx-padding: 10;" />
+    </top>
+
+    <center>
+        <ListView fx:id="movieList" />
+    </center>
+
+    <bottom>
+        <HBox spacing="10" style="-fx-padding: 10;">
+            <Button text="Load Movies" onAction="#loadMovies"/>
+        </HBox>
+    </bottom>
+
+</BorderPane>
